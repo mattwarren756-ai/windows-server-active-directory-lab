@@ -43,4 +43,4 @@ Configuration and testing included:
 
 This is a virtual learning environment rather than a production deployment. The shared folder is hosted on DC-01. Dedicated file servers and file-share redundancy were not implemented due to the resource limitations of my laptop.
 
-See the project report in the `documentation` folder for further configuration details and test results.
+Project report: View PDF
