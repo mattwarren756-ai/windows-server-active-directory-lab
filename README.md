@@ -43,4 +43,5 @@ Configuration and testing included:
 
 This is a virtual learning environment rather than a production deployment. The shared folder is hosted on DC-01. Dedicated file servers and file-share redundancy were not implemented due to the resource limitations of my laptop.
 
-Project report: View PDF
+**Project report:** [View PDF](documentation/Windows_Server_2025_Active_Directory_Lab_Report.pdf)
+
